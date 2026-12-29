@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1817120099528265728",
+    "conversation_id": "2121303404542890451",
+    "created_at": "2026-11-14T16:39:27.000Z",
+    "display_text_range": [
+      14,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T17:39:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121644189301830103"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1833176965433720832",
+          "start": 0,
+          "username": "hoshinoharu5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121644189301830103",
+    "in_reply_to_user_id": "1833176965433720832",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121303404542890451",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@hoshinoharu5 还真是到底为什么控制app附带社交功能太搞笑了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1817120099528265728",
+        "conversation_id": "2121303404542890451",
+        "created_at": "2026-11-14T16:39:27.000Z",
+        "display_text_range": [
+          14,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T17:39:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121644189301830103"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1833176965433720832",
+              "start": 0,
+              "username": "hoshinoharu5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121644189301830103",
+        "in_reply_to_user_id": "1833176965433720832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121303404542890451",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@hoshinoharu5 还真是到底为什么控制app附带社交功能太搞笑了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1833176965433720832",
+        "conversation_id": "2121303404542890451",
+        "created_at": "2026-11-13T18:05:18.000Z",
+        "display_text_range": [
+          0,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T19:05:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121303404542890451"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121303404542890451",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 427,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "谁鸡巴教你们的自慰器控制app弄社交功能的，全是母狗发照片公狗在评论区说马上来个能让他控制的，而且app一打开就是那个傻缺社交页面，映入眼帘的不是安卓像素大腿胸口，就是ai大腿胸口，男的也你爹的发大腿胸口，烦不烦啊，你们都死了，都去死"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-27T08:49:39.000Z",
+        "description": "一次怪誕，跳脫，偶爾帶著童趣的體驗\n@Yun__V",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 18,
+                "username": "Yun__V"
+              }
+            ]
+          }
+        },
+        "id": "1817120099528265728",
+        "is_identity_verified": false,
+        "location": "游乐园",
+        "most_recent_tweet_id": "2121644189301830103",
+        "name": "善良脚",
+        "pinned_tweet_id": "1974749808499057030",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1817120099528265728/1766390853",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052679959010029568/Xb4ryfAX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10226,
+          "following_count": 125,
+          "like_count": 3173,
+          "listed_count": 17,
+          "media_count": 539,
+          "tweet_count": 2552
+        },
+        "url": "",
+        "username": "hX61zi4Jk332357",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-09T16:13:50.000Z",
+        "description": "呆萌小皮特一枚鸭",
+        "id": "1833176965433720832",
+        "is_identity_verified": false,
+        "location": "地狱驻太平洋大使馆",
+        "most_recent_tweet_id": "2121636258577588429",
+        "name": "皮特酱",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1833176965433720832/1725898625",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113105501559095296/1XA5Ep4Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 622,
+          "following_count": 156,
+          "like_count": 6394,
+          "listed_count": 0,
+          "media_count": 1127,
+          "tweet_count": 6625
+        },
+        "url": "",
+        "username": "hoshinoharu5",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
